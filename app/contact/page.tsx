@@ -36,7 +36,7 @@ export default function ContactPage() {
           <article className="support-option"><ShieldCheck aria-hidden="true" /><h3>Data &amp; privacy</h3><p>Review sharing controls and account actions in Settings. Send a privacy request through Help &amp; feedback.</p><Link href="/privacy">Read our privacy policy <ArrowRight size={16} aria-hidden="true" /></Link></article>
           <article className="support-option"><Sparkles aria-hidden="true" /><h3>AI meal estimates</h3><p>Nutrition estimates can vary. Review the food details before saving a meal and send corrections through the app.</p></article>
         </div>
-        <p className="support-access-note">Can’t sign in, or need help with a privacy request? Email <a href="mailto:support@calsnap.me">support@calsnap.me</a>. Please do not include passwords or payment details.</p>
+        <p className="support-access-note">Can’t sign in, or need help with a privacy request? Email <a href="mailto:support@mail.calsnap.me">support@mail.calsnap.me</a>. Please do not include passwords or payment details.</p>
       </section>
     </main>
   );

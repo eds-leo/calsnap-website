@@ -21,7 +21,7 @@ export function LegalAside({ current }: { current: "privacy" | "terms" }) {
           sizes="(max-width: 900px) 100vw, 240px"
         />
       </div>
-      <p className="legal-aside-note">Questions about your data or account? <Link href="/contact">Contact us</Link> or email <a href="mailto:support@calsnap.me">support@calsnap.me</a>.</p>
+      <p className="legal-aside-note">Questions about your data or account? <Link href="/contact">Contact us</Link> or email <a href="mailto:support@mail.calsnap.me">support@mail.calsnap.me</a>.</p>
     </aside>
   );
 }

@@ -1,19 +1,21 @@
+import { LegalAside } from "@/components/legal-aside";
+
 export default function TermsPage() {
   return (
-    <div className="min-h-screen bg-gradient-to-b from-[#1A0F2E] via-[#2B1145] to-[#3A165C]">
-      <div className="container mx-auto max-w-4xl px-4 pt-32 pb-20">
+    <main className="legal-page min-h-screen">
+      <div className="legal-container container mx-auto max-w-6xl px-4 pt-20 pb-20">
         {/* Header */}
-        <div className="text-center mb-16">
-          <h1 className="text-5xl md:text-6xl font-bold mb-4">
-            <span className="bg-gradient-to-r from-purple-300 via-purple-200 to-blue-300 bg-clip-text text-transparent">
-              Terms of Service
-            </span>
-          </h1>
-          <p className="text-white/60">Last updated: May 11, 2025</p>
+        <div className="legal-header mb-12">
+          <p className="legal-eyebrow">CLEAR EXPECTATIONS</p>
+          <h1>Terms of Service</h1>
+          <p className="legal-lede">The agreement for using CalSnap and its services.</p>
+          <p>Last updated: December 24, 2026</p>
         </div>
 
+        <div className="legal-grid">
+        <LegalAside current="terms" />
         {/* Content Card */}
-        <div className="bg-white/10 backdrop-blur-md rounded-3xl border border-white/20 shadow-xl p-8 md:p-12 space-y-8 text-white/80 leading-relaxed">
+        <article className="legal-article bg-white/10 backdrop-blur-md rounded-3xl border border-white/20 shadow-xl p-8 md:p-12 space-y-8 text-white/80 leading-relaxed">
 
         <section>
           <h2 className="text-3xl font-bold mb-4 text-white">1. Acceptance of Terms</h2>
@@ -26,7 +28,7 @@ export default function TermsPage() {
         <section>
           <h2 className="text-3xl font-bold mb-4 text-white">2. Description of Service</h2>
           <p className="text-white/70">
-            CalSnap is a nutrition tracking and meal planning application that uses AI-powered image
+            CalSnap is a nutrition tracking application with meal ideas that uses AI-powered image
             recognition to help users log meals, track calories and macronutrients, and achieve their
             health and fitness goals. The App includes an AI Coach feature for personalized dietary guidance.
           </p>
@@ -50,12 +52,11 @@ export default function TermsPage() {
           </p>
           <ul className="list-disc pl-6 space-y-2 mt-2 text-white/70">
             <li>Premium subscriptions are available as monthly or annual plans</li>
-            <li>Family plans allow up to 6 members under a single subscription</li>
             <li>Payment is processed through Apple App Store or Google Play Store</li>
             <li>Subscriptions auto-renew unless canceled at least 24 hours before the end of the current billing period</li>
             <li>Your account will be charged for renewal within 24 hours prior to the end of the current period</li>
             <li>You can manage and cancel subscriptions in your device&apos;s App Store account settings</li>
-            <li>Any unused portion of a free trial period will be forfeited upon purchasing a subscription</li>
+            <li>If a trial is offered, its terms appear in the App Store or Play Store purchase sheet</li>
             <li>Refunds are handled according to Apple&apos;s or Google&apos;s refund policies</li>
             <li>We reserve the right to change pricing with advance notice to existing subscribers</li>
           </ul>
@@ -69,7 +70,7 @@ export default function TermsPage() {
               href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-purple-300 hover:text-purple-200 underline font-semibold"
+              className="underline font-semibold"
             >
               Apple Standard End User License Agreement (EULA)
             </a>
@@ -87,14 +88,14 @@ export default function TermsPage() {
             <li>You grant us a non-exclusive license to use your content to provide and improve our services</li>
             <li>You are responsible for the accuracy of data you input</li>
             <li>We may use anonymized, aggregated data for research and service improvement</li>
-            <li>Meal photos are sent to AI services for analysis and are not stored by those services beyond processing</li>
+            <li>When you enable AI features, the data described in our Privacy Policy is sent to AI providers for processing</li>
           </ul>
         </section>
 
         <section>
           <h2 className="text-3xl font-bold mb-4 text-white">7. AI Features Disclaimer</h2>
-          <div className="bg-purple-500/10 border border-purple-400/30 rounded-xl p-6">
-            <p className="font-semibold text-purple-200 mb-3">IMPORTANT — AI LIMITATIONS:</p>
+          <div className="legal-callout">
+            <p className="font-semibold mb-3">AI LIMITATIONS</p>
             <ul className="list-disc pl-6 space-y-2 text-white/70">
               <li>AI-powered nutrition estimates are approximations and may not be 100% accurate</li>
               <li>The AI Coach provides general guidance, not medical or professional dietary advice</li>
@@ -106,8 +107,8 @@ export default function TermsPage() {
 
         <section>
           <h2 className="text-3xl font-bold mb-4 text-white">8. Health Information Disclaimer</h2>
-          <div className="bg-yellow-500/10 border border-yellow-400/30 rounded-xl p-6">
-            <p className="font-semibold text-yellow-200 mb-3">IMPORTANT HEALTH DISCLAIMER:</p>
+          <div className="legal-callout legal-callout-health">
+            <p className="font-semibold mb-3">HEALTH INFORMATION</p>
             <ul className="list-disc pl-6 space-y-2 text-white/70">
               <li>CalSnap is for informational purposes only and is not medical advice</li>
               <li>Always consult with healthcare professionals before making dietary changes</li>
@@ -125,11 +126,10 @@ export default function TermsPage() {
             <li>Use the App for any illegal purpose</li>
             <li>Reverse engineer or attempt to extract source code</li>
             <li>Upload malicious content or code</li>
-            <li>Abuse, harass, or harm other users (including family group members)</li>
+            <li>Abuse, harass, or harm other users</li>
             <li>Attempt to gain unauthorized access to our systems</li>
             <li>Use automated tools to access the App without permission</li>
             <li>Circumvent usage limits or subscription restrictions</li>
-            <li>Share subscription access with non-family members on a family plan</li>
           </ul>
         </section>
 
@@ -145,7 +145,7 @@ export default function TermsPage() {
         <section>
           <h2 className="text-3xl font-bold mb-4 text-white">11. Third-Party Services</h2>
           <p className="text-white/70">
-            CalSnap integrates with third-party services (OpenAI, RevenueCat, Apple HealthKit, Supabase, etc.).
+            CalSnap uses third-party services for AI features, purchases, optional health connections, and data storage.
             Your use of these services is subject to their respective terms and privacy policies.
             We are not responsible for the practices of these third-party services.
           </p>
@@ -209,17 +209,18 @@ export default function TermsPage() {
         <section>
           <h2 className="text-3xl font-bold mb-4 text-white">17. Contact Information</h2>
           <p className="text-white/70">
-            For questions about these Terms, please contact us through our{' '}
-            <a href="/contact" className="text-purple-300 hover:text-purple-200 underline font-semibold">
-              contact form
+            For questions about these Terms, please see our{' '}
+            <a href="/contact">
+              support page
             </a>.
           </p>
           <p className="mt-2 text-white/70">
             <strong className="text-white">Website:</strong> https://calsnap.me
           </p>
         </section>
+        </article>
         </div>
       </div>
-    </div>
+    </main>
   );
 }

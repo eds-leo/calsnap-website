@@ -1,23 +1,15 @@
 import type { Metadata } from "next";
-import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
-import { Navigation } from "@/components/navigation";
-
-const plusJakarta = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  display: "swap",
-  variable: "--font-plus-jakarta",
-  weight: ["400", "500", "600", "700", "800"],
-});
+import { Navigation, SiteFooter } from "@/components/navigation";
 
 export const metadata: Metadata = {
   title: "CalSnap - Your AI Nutrition Companion",
-  description: "Your personal AI nutrition companion. Snap a photo, get instant insights, and reach your health goals effortlessly. Available on iOS and Android.",
+  description: "A calmer way to understand your meals. Snap a photo, explore nutrition insights, and follow your progress with CalSnap.",
   keywords: ["nutrition companion", "AI nutrition", "meal analysis", "health goals", "nutrition insights", "wellness", "fitness", "iOS", "Android", "app"],
   authors: [{ name: "CalSnap" }],
   openGraph: {
     title: "CalSnap - Your AI Nutrition Companion",
-    description: "Your personal AI nutrition companion. Snap a photo, get instant insights, and reach your health goals effortlessly.",
+    description: "A calmer way to understand your meals and progress.",
     type: "website",
   },
   other: {
@@ -32,9 +24,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="scroll-smooth">
-      <body className={`${plusJakarta.variable} font-sans antialiased`}>
+      <body className="font-sans antialiased">
         <Navigation />
         {children}
+        <SiteFooter />
       </body>
     </html>
   );

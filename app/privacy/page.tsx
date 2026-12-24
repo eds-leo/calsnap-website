@@ -1,33 +1,35 @@
+import { LegalAside } from "@/components/legal-aside";
+
 export default function PrivacyPage() {
   return (
-    <div className="min-h-screen bg-gradient-to-b from-[#1A0F2E] via-[#2B1145] to-[#3A165C]">
-      <div className="container mx-auto max-w-4xl px-4 pt-32 pb-20">
+    <main className="legal-page min-h-screen">
+      <div className="legal-container container mx-auto max-w-6xl px-4 pt-20 pb-20">
         {/* Header */}
-        <div className="text-center mb-16">
-          <h1 className="text-5xl md:text-6xl font-bold mb-4">
-            <span className="bg-gradient-to-r from-purple-300 via-purple-200 to-blue-300 bg-clip-text text-transparent">
-              Privacy Policy
-            </span>
-          </h1>
-          <p className="text-white/60">Last updated: May 11, 2025</p>
+        <div className="legal-header mb-12">
+          <p className="legal-eyebrow">YOUR DATA, YOUR CHOICE</p>
+          <h1>Privacy Policy</h1>
+          <p className="legal-lede">How CalSnap handles the information you share with us.</p>
+          <p>Last updated: December 24, 2026</p>
         </div>
 
+        <div className="legal-grid">
+        <LegalAside current="privacy" />
         {/* Content Card */}
-        <div className="bg-white/10 backdrop-blur-md rounded-3xl border border-white/20 shadow-xl p-8 md:p-12 space-y-8 text-white/80 leading-relaxed">
+        <article className="legal-article bg-white/10 backdrop-blur-md rounded-3xl border border-white/20 shadow-xl p-8 md:p-12 space-y-8 text-white/80 leading-relaxed">
 
         <section>
           <h2 className="text-3xl font-bold mb-4 text-white">Introduction</h2>
           <p>
             CalSnap (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) is committed to protecting your privacy. This Privacy Policy
             explains how we collect, use, disclose, and safeguard your information when you use our mobile
-            application (&ldquo;the App&rdquo;). By using CalSnap, you consent to the practices described in this policy.
+            application (&ldquo;the App&rdquo;). Where a feature requires a separate permission or choice, the App asks for it before using that feature.
           </p>
         </section>
 
         <section>
           <h2 className="text-3xl font-bold mb-4 text-white">Information We Collect</h2>
 
-          <h3 className="text-xl font-semibold mb-3 text-purple-300">Personal Information</h3>
+          <h3 className="text-xl font-semibold mb-3">Personal Information</h3>
           <ul className="list-disc pl-6 space-y-2 text-white/70">
             <li>Account information (email address, authentication provider)</li>
             <li>Profile data (name, date of birth, gender, height, weight)</li>
@@ -36,7 +38,7 @@ export default function PrivacyPage() {
             <li>Health conditions relevant to nutrition</li>
           </ul>
 
-          <h3 className="text-xl font-semibold mb-3 mt-6 text-purple-300">Usage Information</h3>
+          <h3 className="text-xl font-semibold mb-3 mt-6">Usage Information</h3>
           <ul className="list-disc pl-6 space-y-2 text-white/70">
             <li>Meal photos and AI-analyzed nutrition data</li>
             <li>Food intake logs and daily summaries</li>
@@ -44,14 +46,14 @@ export default function PrivacyPage() {
             <li>App usage statistics and feature interactions</li>
           </ul>
 
-          <h3 className="text-xl font-semibold mb-3 mt-6 text-purple-300">Health Data</h3>
+          <h3 className="text-xl font-semibold mb-3 mt-6">Health Data</h3>
           <ul className="list-disc pl-6 space-y-2 text-white/70">
-            <li>Apple HealthKit data (if you grant permission) — read and write access for calories, macronutrients, and activity</li>
+            <li>Health data you choose to connect through Apple Health, subject to the permissions you grant</li>
             <li>Weight and body measurement tracking</li>
             <li>Calorie and macronutrient tracking</li>
           </ul>
 
-          <h3 className="text-xl font-semibold mb-3 mt-6 text-purple-300">Subscription Information</h3>
+          <h3 className="text-xl font-semibold mb-3 mt-6">Subscription Information</h3>
           <ul className="list-disc pl-6 space-y-2 text-white/70">
             <li>Subscription status and plan tier (managed via RevenueCat)</li>
             <li>We do not store payment card details — all payments are processed by Apple or Google</li>
@@ -67,7 +69,7 @@ export default function PrivacyPage() {
             <li>Track your progress toward health and nutrition goals</li>
             <li>Generate daily nutrition summaries and insights</li>
             <li>Send notifications and meal reminders (with your permission)</li>
-            <li>Improve our services, AI models, and develop new features</li>
+            <li>Maintain and improve the App and develop new features</li>
             <li>Comply with legal obligations</li>
           </ul>
         </section>
@@ -75,11 +77,8 @@ export default function PrivacyPage() {
         <section>
           <h2 className="text-3xl font-bold mb-4 text-white">Data Storage and Security</h2>
           <p>
-            Your data is stored securely using industry-standard encryption. We use Supabase for data
-            storage with row-level security policies ensuring you can only access your own data.
-            All data is transmitted over HTTPS/TLS encryption. We implement appropriate technical and
-            organizational security measures to protect your information from unauthorized access,
-            alteration, disclosure, or destruction.
+            We use Supabase to store account and app data. We apply access controls and transport encryption
+            to help protect information in transit and at rest. No online service can guarantee absolute security.
           </p>
         </section>
 
@@ -117,24 +116,23 @@ export default function PrivacyPage() {
             <li>Access your personal data</li>
             <li>Correct inaccurate data</li>
             <li>Request deletion of your data and account</li>
-            <li>Export your data (available in Account Settings)</li>
+            <li>Request a copy of your account data</li>
             <li>Opt-out of marketing communications</li>
             <li>Withdraw consent for data processing</li>
             <li>Revoke HealthKit permissions at any time via iOS Settings</li>
           </ul>
           <p className="mt-4 text-white/70">
-            To exercise these rights, use the Account Settings within the App or contact us via our
-            contact form.
+            To exercise these rights, use Account Settings in the App or send a request through
+            Profile → Help &amp; feedback.
           </p>
         </section>
 
         <section>
           <h2 className="text-3xl font-bold mb-4 text-white">Data Retention</h2>
           <p className="text-white/70">
-            We retain your personal information for as long as your account is active or as needed to
-            provide you services. If you request account deletion, we will delete your data within 30 days,
-            except where we are required by law to retain certain information. Anonymized, aggregated data
-            may be retained indefinitely for service improvement.
+            We retain account information while your account is active and as needed to provide the App.
+            You can request account deletion in Settings or through support. Some information may be retained
+            when required for legal, security, or transaction records.
           </p>
         </section>
 
@@ -169,17 +167,18 @@ export default function PrivacyPage() {
         <section>
           <h2 className="text-3xl font-bold mb-4 text-white">Contact Us</h2>
           <p className="text-white/70">
-            If you have questions about this Privacy Policy, please contact us through our{' '}
-            <a href="/contact" className="text-purple-300 hover:text-purple-200 underline font-semibold">
-              contact form
+            If you have questions about this Privacy Policy, please see our{' '}
+            <a href="/contact">
+              support page
             </a>.
           </p>
           <p className="mt-2 text-white/70">
             <strong className="text-white">Website:</strong> https://calsnap.me
           </p>
         </section>
+        </article>
         </div>
       </div>
-    </div>
+    </main>
   );
 }

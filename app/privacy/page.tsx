@@ -9,7 +9,7 @@ export default function PrivacyPage() {
           <p className="legal-eyebrow">YOUR DATA, YOUR CHOICE</p>
           <h1>Privacy Policy</h1>
           <p className="legal-lede">How CalSnap handles the information you share with us.</p>
-          <p>Last updated: December 24, 2026</p>
+          <p>Last updated: December 25, 2026</p>
         </div>
 
         <div className="legal-grid">
@@ -43,7 +43,7 @@ export default function PrivacyPage() {
             <li>Meal photos and AI-analyzed nutrition data</li>
             <li>Food intake logs and daily summaries</li>
             <li>AI Coach conversation history</li>
-            <li>App usage statistics and feature interactions</li>
+            <li>Crash and error diagnostics when reporting is enabled</li>
           </ul>
 
           <h3 className="text-xl font-semibold mb-3 mt-6">Health Data</h3>
@@ -63,9 +63,7 @@ export default function PrivacyPage() {
         <section>
           <h2 className="text-3xl font-bold mb-4 text-white">How We Use Your Information</h2>
           <ul className="list-disc pl-6 space-y-2 text-white/70">
-            <li>Provide personalized nutrition recommendations via AI analysis</li>
-            <li>Analyze food photos using AI to estimate nutritional content</li>
-            <li>Power the AI Coach feature for personalized dietary guidance</li>
+            <li>Provide AI meal estimates, insights, and Coach responses when you allow AI sharing</li>
             <li>Track your progress toward health and nutrition goals</li>
             <li>Generate daily nutrition summaries and insights</li>
             <li>Send notifications and meal reminders (with your permission)</li>
@@ -86,12 +84,14 @@ export default function PrivacyPage() {
           <h2 className="text-3xl font-bold mb-4 text-white">Third-Party Services</h2>
           <p className="text-white/70">We use the following third-party services:</p>
           <ul className="list-disc pl-6 space-y-2 mt-2 text-white/70">
-            <li><strong className="text-white">OpenAI:</strong> For AI-powered food recognition, nutrition analysis, and AI Coach conversations. Meal photos and text are sent to OpenAI for processing.</li>
-            <li><strong className="text-white">RevenueCat:</strong> For subscription management and entitlement verification. RevenueCat receives your anonymous user ID and purchase receipts.</li>
+            <li><strong className="text-white">OpenAI:</strong> When you allow AI sharing and use an AI feature, CalSnap sends the information needed for that request. Depending on the feature, this can include a meal photo and food details, relevant health profile and nutrition data, and your Coach message. You can change your AI sharing choice in Settings.</li>
+            <li><strong className="text-white">RevenueCat:</strong> For subscription management and entitlement verification. RevenueCat receives an account identifier and purchase information.</li>
             <li><strong className="text-white">Apple HealthKit:</strong> For syncing health and activity data (only with your explicit permission). Health data is never shared with advertisers.</li>
             <li><strong className="text-white">Supabase:</strong> For secure data storage, authentication, and serverless functions.</li>
             <li><strong className="text-white">Apple Sign-In / Google OAuth:</strong> For secure authentication.</li>
             <li><strong className="text-white">Expo / EAS:</strong> For app delivery and push notifications.</li>
+            <li><strong className="text-white">Resend:</strong> For account-related email, including account-deletion confirmation.</li>
+            <li><strong className="text-white">Sentry:</strong> For crash and error diagnostics when reporting is configured in the released App.</li>
           </ul>
           <p className="mt-4 text-white/70">
             These services have their own privacy policies governing their use of your information.
@@ -102,8 +102,9 @@ export default function PrivacyPage() {
         <section>
           <h2 className="text-3xl font-bold mb-4 text-white">Tracking and Analytics</h2>
           <p className="text-white/70">
-            CalSnap does not use third-party advertising trackers. We collect anonymous usage analytics
-            to improve the App experience. We do not sell your personal data to third parties. We do not
+            CalSnap does not use third-party advertising trackers. The current App does not send
+            feature-usage analytics. When configured, crash reporting helps us diagnose failures.
+            We do not sell your personal data to third parties. We do not
             track you across other apps or websites. In accordance with Apple&apos;s App Tracking Transparency
             framework, we do not engage in tracking as defined by Apple.
           </p>
@@ -117,8 +118,7 @@ export default function PrivacyPage() {
             <li>Correct inaccurate data</li>
             <li>Request deletion of your data and account</li>
             <li>Request a copy of your account data</li>
-            <li>Opt-out of marketing communications</li>
-            <li>Withdraw consent for data processing</li>
+            <li>Change your choice about sharing data for AI features</li>
             <li>Revoke HealthKit permissions at any time via iOS Settings</li>
           </ul>
           <p className="mt-4 text-white/70">

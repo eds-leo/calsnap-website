@@ -44,7 +44,7 @@ export function CircleInviteActions({ token }: { token: string }) {
         <span className="referral-code-value circle-invite-code-value">
           {token.match(/.{1,8}/g)?.join(" ")}
         </span>
-        <button type="button" onClick={copyCode} aria-label="Copy Circle invitation code">
+        <button type="button" onClick={copyCode} aria-label="Copy friend invitation code">
           {copyState === "copied" ? <Check size={19} aria-hidden="true" /> : <Copy size={19} aria-hidden="true" />}
           <span>{copyState === "copied" ? "Copied" : "Copy"}</span>
         </button>
@@ -55,7 +55,7 @@ export function CircleInviteActions({ token }: { token: string }) {
         </p>
       )}
       <p className="auth-return-note">
-        If the app does not open, copy the code and enter it in Your Circles.
+        If the app does not open, copy the code and enter it in My Circle → Invite a friend.
       </p>
     </div>
   );

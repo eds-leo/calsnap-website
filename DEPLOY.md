@@ -9,12 +9,12 @@ the CalSnap light and dark visual theme.
 ## Circle invitations
 
 `/circle/<32-character-token>` is a server-rendered landing page. It never
-joins a Circle; the visitor opens CalSnap and confirms the invitation there.
+connects friends; the visitor opens CalSnap and confirms the request there.
 Set `CALSNAP_SUPABASE_ANON_KEY` in the Vercel project to the public Supabase
 anon/publishable key for the CalSnap project. `CALSNAP_SUPABASE_URL` is optional
 and defaults to `https://api.calsnap.me`. The server uses the anon key only to
-call `preview_circle_invite`, which returns the Circle name for an unexpired
-invitation. If the key or RPC is unavailable, the page gives a generic app
+call `preview_circle_friend_invite`, which returns the inviter's Circle display
+name for an unexpired invitation. If the key or RPC is unavailable, the page gives a generic app
 handoff and explains that the app will check the invitation. Do not enable
 Circle sharing in the app until that RPC, valid and expired previews, QR
 scanning, and signed-out resume pass on a signed device.

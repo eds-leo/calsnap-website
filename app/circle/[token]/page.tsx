@@ -8,24 +8,24 @@ import { CircleInviteActions } from "./circle-invite-actions";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "Your CalSnap Circle invitation",
-  description: "Review a private Circle invitation in CalSnap.",
+  title: "Your CalSnap friend invitation",
+  description: "Review a private friend invitation in CalSnap.",
   robots: { index: false, follow: false },
 };
 
 type Preview =
-  | { status: "ready"; circleName: string }
+  | { status: "ready"; inviterName: string }
   | { status: "invalid" }
   | { status: "unavailable" };
 
-async function previewCircle(token: string): Promise<Preview> {
+async function previewFriendInvite(token: string): Promise<Preview> {
   const anonKey = process.env.CALSNAP_SUPABASE_ANON_KEY;
   if (!anonKey) return { status: "unavailable" };
 
   const baseUrl = process.env.CALSNAP_SUPABASE_URL || "https://api.calsnap.me";
   try {
     const response = await fetch(
-      `${baseUrl.replace(/\/$/, "")}/rest/v1/rpc/preview_circle_invite`,
+      `${baseUrl.replace(/\/$/, "")}/rest/v1/rpc/preview_circle_friend_invite`,
       {
         method: "POST",
         headers: {
@@ -41,9 +41,9 @@ async function previewCircle(token: string): Promise<Preview> {
     if (!response.ok) return { status: "unavailable" };
     const data: unknown = await response.json();
     if (!Array.isArray(data) || data.length === 0) return { status: "invalid" };
-    const name = data[0]?.circle_name;
+    const name = data[0]?.inviter_name;
     return typeof name === "string" && name.length > 0
-      ? { status: "ready", circleName: name }
+      ? { status: "ready", inviterName: name }
       : { status: "unavailable" };
   } catch {
     return { status: "unavailable" };
@@ -59,7 +59,7 @@ export default async function CircleInvitePage({
   const token = rawToken.toLowerCase();
   const validToken = /^[a-f0-9]{32}$/.test(token);
   const preview = validToken
-    ? await previewCircle(token)
+    ? await previewFriendInvite(token)
     : ({ status: "invalid" } as const);
   const canOpenApp = validToken && preview.status !== "invalid";
 
@@ -67,26 +67,26 @@ export default async function CircleInvitePage({
     <main className="auth-return-page">
       <section className="auth-return-shell" aria-labelledby="circle-invite-title">
         <div className="auth-return-copy">
-          <p className="auth-return-eyebrow">CALSNAP / PRIVATE CIRCLE</p>
+          <p className="auth-return-eyebrow">CALSNAP / FRIEND INVITATION</p>
           <div className="referral-mark" aria-hidden="true">
             <UsersRound size={29} strokeWidth={1.8} />
           </div>
           <h1 id="circle-invite-title">
             {preview.status === "ready"
-              ? `You’re invited to ${preview.circleName}.`
+              ? `${preview.inviterName} invited you to connect.`
               : preview.status === "invalid"
                 ? "This invitation is no longer available."
-                : "There’s room for you at the table."}
+                : "Good food is better shared."}
           </h1>
           <p className="auth-return-lead">
             {preview.status === "invalid"
-              ? "This Circle link has expired or been withdrawn. Ask your friend for a new invitation."
-              : "Open CalSnap to preview the Circle. You decide whether to join after signing in; your meals and health details stay private."}
+              ? "This friend link has expired or been withdrawn. Ask your friend for a new invitation."
+              : "Snap meals, see nutrition estimates, and share only the moments you choose. Open CalSnap to review the friend invitation. Your journal and health details stay private."}
           </p>
           {canOpenApp && <CircleInviteActions token={token} />}
           {preview.status === "unavailable" && validToken && (
             <p className="auth-return-note">
-              The Circle preview is temporarily unavailable here. CalSnap will check the invitation before you join.
+              We can’t preview the invitation here right now. CalSnap will check it before you send a friend request.
             </p>
           )}
           <div className="auth-return-support">

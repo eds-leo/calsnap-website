@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
-export function LegalAside({ current }: { current: "privacy" | "terms" }) {
+export function LegalAside({ current }: { current: "privacy" | "terms" | "delete-account" }) {
   return (
     <aside className="legal-aside" aria-label="Legal documents">
       <p className="legal-aside-label">CALSNAP / YOUR TRUST</p>
@@ -11,6 +11,9 @@ export function LegalAside({ current }: { current: "privacy" | "terms" }) {
         </Link>
         <Link href="/terms" aria-current={current === "terms" ? "page" : undefined}>
           <span>02</span> Terms of service
+        </Link>
+        <Link href="/delete-account" aria-current={current === "delete-account" ? "page" : undefined}>
+          <span>03</span> Delete your account
         </Link>
       </nav>
       <div className="legal-aside-photo">

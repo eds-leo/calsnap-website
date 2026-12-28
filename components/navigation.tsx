@@ -74,6 +74,7 @@ export function SiteFooter() {
           <Link href="/terms">Terms</Link>
           <Link href="/accessibility">Accessibility</Link>
           <Link href="/contact">Contact</Link>
+          <Link href="/delete-account">Delete account</Link>
         </div>
         <p className="site-copyright">© {new Date().getFullYear()} CalSnap</p>
       </div>

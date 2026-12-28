@@ -125,6 +125,7 @@ export default function PrivacyPage() {
             To exercise these rights, use Account Settings in the App or send a request through
             Profile → Help &amp; feedback.
           </p>
+          <p className="mt-4 text-white/70">For step-by-step instructions, see <a href="/delete-account">how to delete your CalSnap account</a>.</p>
         </section>
 
         <section>

@@ -3,9 +3,9 @@ import Link from "next/link";
 import { ArrowRight, Camera, ChartNoAxesColumnIncreasing, Sparkles } from "lucide-react";
 
 const features = [
-  { number: "01", icon: Camera, title: "See the whole meal", text: "Start with a photo. Keep a record of what you ate without turning every meal into paperwork." },
-  { number: "02", icon: Sparkles, title: "Understand the details", text: "Explore estimated nutrition and the ingredients behind it, then review the result before saving." },
-  { number: "03", icon: ChartNoAxesColumnIncreasing, title: "Follow your rhythm", text: "Look back at days and weeks with a clearer view of your meals, goals, and progress." },
+  { number: "01", icon: Camera, title: "Snap a meal", text: "Start with a photo, scan a barcode, or add a meal yourself." },
+  { number: "02", icon: Sparkles, title: "Review the estimate", text: "Check and correct estimated calories and nutrients before they enter your journal." },
+  { number: "03", icon: ChartNoAxesColumnIncreasing, title: "Find your rhythm", text: "Look back at your meals and progress across days and weeks." },
 ];
 
 export default function Home() {
@@ -16,12 +16,12 @@ export default function Home() {
           <div className="home-hero-copy">
             <p className="home-eyebrow"><span /> CALSNAP / NUTRITION, MADE CLEAR</p>
             <h1>A clearer picture of <em>every meal.</em></h1>
-            <p className="home-hero-description">A thoughtful way to log food, understand nutrition, and see how your choices add up over time.</p>
+            <p className="home-hero-description">Snap what you eat, review the nutrition estimate, and see your patterns over time.</p>
             <div className="home-actions">
-              <a className="home-primary-action" href="#how-it-works">Explore CalSnap <ArrowRight size={18} aria-hidden="true" /></a>
+              <a className="home-primary-action" href="#how-it-works">See how it works <ArrowRight size={18} aria-hidden="true" /></a>
               <Link className="home-secondary-action" href="/privacy">How we handle your data</Link>
             </div>
-            <p className="home-hero-note">Built for everyday meals, with your choices in your hands.</p>
+            <p className="home-hero-note">Photo nutrition is an estimate you can review and correct.</p>
           </div>
           <div className="home-hero-media">
             <div className="home-hero-photo">
@@ -36,7 +36,7 @@ export default function Home() {
         <div className="home-section-heading">
           <p className="home-eyebrow">A MORE HUMAN WAY TO TRACK</p>
           <h2>Less effort. More understanding.</h2>
-          <p>Useful details, presented with room to breathe.</p>
+          <p>A simple path from the first photo to a more useful food journal.</p>
         </div>
         <div className="home-feature-grid">
           {features.map(({ number, icon: Icon, title, text }) => (
@@ -55,7 +55,7 @@ export default function Home() {
           <p className="home-eyebrow">REAL LIFE IS THE STARTING POINT</p>
           <h2>Good food deserves a closer look.</h2>
           <p>Every meal has more to it than a number. CalSnap helps you notice the ingredients, patterns, and progress that matter to you.</p>
-          <Link href="/terms">Learn how CalSnap works <ArrowRight size={18} aria-hidden="true" /></Link>
+          <a href="#how-it-works">See how CalSnap works <ArrowRight size={18} aria-hidden="true" /></a>
         </div>
       </section>
 

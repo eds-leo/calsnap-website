@@ -19,8 +19,8 @@ type Preview =
   | { status: "unavailable" };
 
 async function previewFriendInvite(token: string): Promise<Preview> {
-  const anonKey = process.env.CALSNAP_SUPABASE_ANON_KEY;
-  if (!anonKey) return { status: "unavailable" };
+  const apiKey = process.env.CALSNAP_SUPABASE_PUBLISHABLE_KEY || process.env.CALSNAP_SUPABASE_ANON_KEY;
+  if (!apiKey) return { status: "unavailable" };
 
   const baseUrl = process.env.CALSNAP_SUPABASE_URL || "https://api.calsnap.me";
   try {
@@ -29,8 +29,9 @@ async function previewFriendInvite(token: string): Promise<Preview> {
       {
         method: "POST",
         headers: {
-          apikey: anonKey,
-          Authorization: `Bearer ${anonKey}`,
+          apikey: apiKey,
+          // Legacy JWT keys need a bearer header. New publishable keys do not.
+          ...(!apiKey.startsWith("sb_publishable_") ? { Authorization: `Bearer ${apiKey}` } : {}),
           "Content-Type": "application/json",
         },
         body: JSON.stringify({ p_token: token }),

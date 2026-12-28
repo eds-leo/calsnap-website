@@ -3,17 +3,22 @@ import "./globals.css";
 import { Navigation, SiteFooter } from "@/components/navigation";
 
 export const metadata: Metadata = {
-  title: "CalSnap - Your AI Nutrition Companion",
-  description: "A calmer way to understand your meals. Snap a photo, explore nutrition insights, and follow your progress with CalSnap.",
-  keywords: ["nutrition companion", "AI nutrition", "meal analysis", "health goals", "nutrition insights", "wellness", "fitness", "iOS", "Android", "app"],
+  metadataBase: new URL("https://calsnap.me"),
+  title: "CalSnap | A clearer picture of every meal",
+  description: "Snap a meal, review its nutrition estimate, and see your patterns over time with CalSnap.",
+  keywords: ["CalSnap", "food journal", "meal photo", "nutrition estimates", "meal tracking", "nutrition progress", "iPhone app"],
   authors: [{ name: "CalSnap" }],
   openGraph: {
-    title: "CalSnap - Your AI Nutrition Companion",
-    description: "A calmer way to understand your meals and progress.",
+    title: "CalSnap | A clearer picture of every meal",
+    description: "Snap a meal, review its nutrition estimate, and see your patterns over time.",
     type: "website",
+    images: [{ url: "/meal-editorial.png", width: 1400, height: 788, alt: "A colorful meal with salmon, greens, grains, and citrus" }],
   },
-  other: {
-    'apple-itunes-app': 'app-id=6760557467',
+  twitter: {
+    card: "summary_large_image",
+    title: "CalSnap | A clearer picture of every meal",
+    description: "Snap a meal, review its nutrition estimate, and see your patterns over time.",
+    images: ["/meal-editorial.png"],
   },
 };
 

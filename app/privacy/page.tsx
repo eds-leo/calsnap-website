@@ -9,7 +9,7 @@ export default function PrivacyPage() {
           <p className="legal-eyebrow">YOUR DATA, YOUR CHOICE</p>
           <h1>Privacy Policy</h1>
           <p className="legal-lede">How CalSnap handles the information you share with us.</p>
-          <p>Last updated: December 25, 2026</p>
+          <p>Last updated: December 28, 2026</p>
         </div>
 
         <div className="legal-grid">
@@ -43,6 +43,8 @@ export default function PrivacyPage() {
             <li>Meal photos and AI-analyzed nutrition data</li>
             <li>Food intake logs and daily summaries</li>
             <li>AI Coach conversation history</li>
+            <li>Circle friend requests, accepted connections, and reports you submit</li>
+            <li>Photos, captions, food labels, and nutrition details you choose to post as Circle Moments</li>
             <li>Crash and error diagnostics when reporting is enabled</li>
           </ul>
 
@@ -67,9 +69,26 @@ export default function PrivacyPage() {
             <li>Track your progress toward health and nutrition goals</li>
             <li>Generate daily nutrition summaries and insights</li>
             <li>Send notifications and meal reminders (with your permission)</li>
+            <li>Show Moments to the friends you choose and manage friend requests, blocks, and reports</li>
             <li>Maintain and improve the App and develop new features</li>
             <li>Comply with legal obligations</li>
           </ul>
+        </section>
+
+        <section>
+          <h2 className="text-3xl font-bold mb-4 text-white">Circle and Invitations</h2>
+          <p className="text-white/70">
+            Circle sharing is optional. When you post a Moment, its photo, caption, food labels, and
+            nutrition details can be seen by your accepted friends or by the smaller group you select.
+            Friends can react and comment. A weekly activity table is a separate opt-in choice; it shares
+            how many days you logged a meal, not your calories, weight, or health score. You can remove
+            a friend, block an account, report a Moment, or stop sharing your weekly result in the App.
+          </p>
+          <p className="mt-4 text-white/70">
+            If you choose a person from your device contacts to send an invitation, CalSnap uses the
+            selected phone number or email address to open your device&apos;s message or email composer.
+            CalSnap does not upload your address book or send an invitation until you choose to send it.
+          </p>
         </section>
 
         <section>
@@ -119,6 +138,7 @@ export default function PrivacyPage() {
             <li>Request deletion of your data and account</li>
             <li>Request a copy of your account data</li>
             <li>Change your choice about sharing data for AI features</li>
+            <li>Choose who sees a Circle Moment and stop sharing your weekly activity result</li>
             <li>Revoke HealthKit permissions at any time via iOS Settings</li>
           </ul>
           <p className="mt-4 text-white/70">

@@ -9,7 +9,7 @@ export default function TermsPage() {
           <p className="legal-eyebrow">CLEAR EXPECTATIONS</p>
           <h1>Terms of Service</h1>
           <p className="legal-lede">The agreement for using CalSnap and its services.</p>
-          <p>Last updated: December 24, 2026</p>
+          <p>Last updated: December 28, 2026</p>
         </div>
 
         <div className="legal-grid">
@@ -89,7 +89,16 @@ export default function TermsPage() {
             <li>You are responsible for the accuracy of data you input</li>
             <li>We may use anonymized, aggregated data for research and service improvement</li>
             <li>When you enable AI features, the data described in our Privacy Policy is sent to AI providers for processing</li>
+            <li>If you post a Circle Moment, the friends you allow may view its photo, caption, food labels, and nutrition details</li>
+            <li>Only share photos and other content that you have the right to share, and avoid posting another person&apos;s private information without permission</li>
           </ul>
+          <p className="mt-4 text-white/70">
+            Circle is optional. You control whether to post a Moment and whether to share with all
+            accepted friends or a smaller selection. The weekly activity table requires a separate
+            choice and shares only your count of days with a logged meal. You may remove friends,
+            block accounts, and report content in the App. We may review reports and remove content
+            or restrict accounts that violate these Terms.
+          </p>
         </section>
 
         <section>

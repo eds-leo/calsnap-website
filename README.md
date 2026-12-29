@@ -1,6 +1,6 @@
-# CalSnap Legal Pages
+# CalSnap Website
 
-Simple Next.js website hosting privacy policy and terms of use for the CalSnap mobile app.
+Next.js website for CalSnap, including product, download, support, privacy, and terms pages.
 
 ## Tech Stack
 
@@ -15,6 +15,7 @@ Simple Next.js website hosting privacy policy and terms of use for the CalSnap m
 - `/` - Homepage with app info and links
 - `/privacy` - Privacy Policy
 - `/terms` - Terms of Use
+- `/download` - Open the installed app or find its App Store listing after launch
 
 ## Local Development
 
@@ -73,7 +74,9 @@ Use these URLs in App Store Connect:
 
 ## Environment Variables
 
-No environment variables needed for this simple site.
+Set `CALSNAP_APP_STORE_LIVE=true` in Vercel only after the public App Store
+listing for app `6760557467` resolves. Redeploy to show the download button.
+Until then, `/download` shows the release status without a broken store link.
 
 ## License
 

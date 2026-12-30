@@ -6,6 +6,19 @@ import { ArrowRight, Camera } from "lucide-react";
 export const metadata: Metadata = {
   title: "Get CalSnap",
   description: "Open CalSnap or get the app to keep a clearer picture of every meal.",
+  openGraph: {
+    title: "Get CalSnap",
+    description: "Open CalSnap or get the app.",
+    url: "/download",
+    type: "website",
+    images: [],
+  },
+  twitter: {
+    card: "summary",
+    title: "Get CalSnap",
+    description: "Open CalSnap or get the app.",
+    images: [],
+  },
 };
 
 export default function DownloadPage() {

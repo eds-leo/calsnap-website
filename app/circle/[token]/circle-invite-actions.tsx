@@ -55,7 +55,7 @@ export function CircleInviteActions({ token }: { token: string }) {
         </p>
       )}
       <p className="auth-return-note">
-        If the app does not open, copy the code and enter it in My Circle → Invite a friend.
+        If the app does not open, copy the code. In CalSnap, open Profile’s Share &amp; invite menu → Scan a friend’s QR → Use a link instead.
       </p>
     </div>
   );

@@ -9,7 +9,7 @@ export default function TermsPage() {
           <p className="legal-eyebrow">CLEAR EXPECTATIONS</p>
           <h1>Terms of Service</h1>
           <p className="legal-lede">The agreement for using CalSnap and its services.</p>
-          <p>Last updated: December 28, 2026</p>
+          <p>Last updated: December 31, 2026</p>
         </div>
 
         <div className="legal-grid">
@@ -85,9 +85,8 @@ export default function TermsPage() {
           <h2 className="text-3xl font-bold mb-4 text-white">6. User Content and Data</h2>
           <ul className="list-disc pl-6 space-y-2 text-white/70">
             <li>You retain ownership of photos and data you upload</li>
-            <li>You grant us a non-exclusive license to use your content to provide and improve our services</li>
+            <li>You allow us to store, process, and display your content as needed to provide the features you use and administer the service, as described in our Privacy Policy</li>
             <li>You are responsible for the accuracy of data you input</li>
-            <li>We may use anonymized, aggregated data for research and service improvement</li>
             <li>When you enable AI features, the data described in our Privacy Policy is sent to AI providers for processing</li>
             <li>If you post a Circle Moment, the friends you allow may view its photo, caption, food labels, and nutrition details</li>
             <li>Only share photos and other content that you have the right to share, and avoid posting another person&apos;s private information without permission</li>
@@ -145,9 +144,9 @@ export default function TermsPage() {
         <section>
           <h2 className="text-3xl font-bold mb-4 text-white">10. Intellectual Property</h2>
           <p className="text-white/70">
-            All content, features, and functionality of CalSnap (including but not limited to text,
-            graphics, logos, icons, images, AI models, and software) are owned by CalSnap and protected by
-            copyright, trademark, and other intellectual property laws.
+            CalSnap&apos;s branding, app code, interface, and original content are owned by CalSnap
+            or its licensors and protected by applicable intellectual property laws. Third-party
+            services and models retain their own ownership and license terms.
           </p>
         </section>
 
